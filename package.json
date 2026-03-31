@@ -1,0 +1,21 @@
+{
+  "name": "playwrightbdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "bdd:gen":"bddgen",
+    "test":"playwright test",
+    "bdd":"npm run test && npm run bdd:gen"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  },
+  "dependencies": {
+    "playwright-bdd": "^8.5.0"
+  }
+}
